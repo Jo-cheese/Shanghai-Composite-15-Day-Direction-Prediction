@@ -1,0 +1,8 @@
+data/
+outputs/private/
+*.csv
+!examples/*.csv
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
